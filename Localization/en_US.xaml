@@ -1,0 +1,222 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <sys:String x:Key="LOCLocalAchievementsReadingData">Reading local data: {0}...</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSyncProgress">Synchronizing local achievements...</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsRestartPrompt">{0} local achievements have been synchronized!&#x0a;&#x0a;Since the visual interface requires a reload, do you want to restart Playnite now to apply the changes?</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSyncComplete">Steam Tools - Sync Complete</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsUpToDate">Everything is up to date! No new local achievements detected.</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSteamToolsTitle">Steam Tools</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsTrackerNotification">Steam Tools Tracker: {0} new achievements recovered for {1}!</sys:String>
+
+    <sys:String x:Key="LOCLocalAchievementsSyncAchievementsMenu">Sync Achievements</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsPlaytimeMenuSection">Playtime</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSyncPlaytimeMenu">Sync from Steam (Steam → Playnite)</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsPlaytimeProgress">Syncing playtime...</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsPlaytimeResult">Playtime updated from Steam: {0}&#x0a;Skipped (Playnite already has equal or more time): {1}&#x0a;No Steam playtime found: {2}</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsPlaytimeTitle">Local Achievements - Playtime</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsEditPlaytimeMenu">Edit in Steam...</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsEditPlaytimePrompt">Set Steam playtime for {0}:</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsEditPlaytimeHoursLabel">Hours:</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsEditPlaytimeMinutesLabel">Minutes (0–59):</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsEditPlaytimeSave">Save</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsEditPlaytimeCancel">Cancel</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsEditPlaytimeInvalid">Invalid value. Enter non-negative whole numbers (hours ≥ 0, minutes 0–59).</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsEditPlaytimeDone">Playtime for {0} updated to {1}h {2:00}m ({3} min) in Steam and Playnite.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsEditPlaytimeRestartSteam">&#x0a;&#x0a;Steam is currently running. Restart Steam so it reads the updated playtime (closing Steam normally may overwrite localconfig.vdf).</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsEditPlaytimeRestartSteamPrompt">Steam is currently running. To prevent Steam from overwriting the change and to apply the new playtime right away, Steam should be closed before saving and reopened afterwards.&#x0a;&#x0a;Restart Steam automatically now?</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsEditPlaytimeGameRunning">A game is currently running. Close it before editing Steam playtime.</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsEditPlaytimeRestartingSteam">Closing Steam, saving playtime, and reopening Steam...</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsEditPlaytimeFailed">Could not update Steam playtime: {0}</sys:String>
+
+    <sys:String x:Key="LOCLocalAchievementsSettingsAutoStartup">Sync achievements automatically when Playnite starts</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsAutoPlaytime">Update playtime from Steam automatically (new games and startup)</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsAutoPlaytimeHint">For Steam Tools / Lua Tools games: if Steam has more playtime than Playnite, Playnite is updated to the Steam value. If Playnite has equal or more, nothing changes.</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsSyncAllPlaytime">Sync playtime for ALL Steam games in Playnite (including uninstalled)</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsSyncAllPlaytimeHint">Rule: only updates Playnite when Steam's playtime (localconfig.vdf) is GREATER than Playnite's current value. If Playnite already has equal or more time, nothing changes.</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsSyncAllPlaytimeNow">Sync all Steam games playtime now</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsSyncAllDisabled">Enable the option above first to sync playtime for all Steam games.</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsSteamPlaytimeEditor">Enable Steam playtime editing options in game menu (Edit hours / Send Playnite hours to Steam)</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsSteamPlaytimeEditorHint">Optional: shows right-click options to edit Steam localconfig.vdf playtime directly or send Playnite's playtime to Steam for Steam Tools / Lua Tools / GreenLuma games.</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsPushPlaytimeMenu">Send from Playnite to Steam</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsPushPlaytimeConfirm">Send Playnite playtime ({1}h {2:00}m / {3} min) to Steam for {0}?</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsPushPlaytimeNotSteamTools">{0} is not a Steam Tools / Lua Tools / GreenLuma game (no stplug-in .lua file found).</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsPlaytimeNotification">{0}: {1}h of playtime imported from Steam.</sys:String>
+
+    <sys:String x:Key="LOCLocalAchievementsSettingsSubtitle">Extension for SuccessStory</sys:String>
+
+    <sys:String x:Key="LOCLocalAchievementsDiagnosticMenu">Copy Diagnostic Report</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsOpenLog">Open Log Folder</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsDiagnosticProgress">Collecting diagnostic data...</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsDiagnosticDone">Diagnostic report copied to the clipboard. Paste it into your GitHub issue.&#x0a;&#x0a;{0}</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsSyncNothing">No achievements were updated.&#x0a;&#x0a;{0}&#x0a;&#x0a;Use Copy Diagnostic Report and attach it to your GitHub issue.</sys:String>
+
+    <sys:String x:Key="LOCLocalAchievementsUpdateTitle">Local Achievements - Update available</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsUpdatePrompt">A new version is available.&#x0a;&#x0a;Installed version: {0}&#x0a;New version: {1}&#x0a;&#x0a;What's new:&#x0a;{2}&#x0a;&#x0a;Update now?</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsUpdateNotification">Local Achievements {1} is available (installed: {0}). Click to see what is new and update.</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsUpdateDownloading">Downloading and verifying the update...</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsUpdateDone">Version {0} was installed and verified.&#x0a;&#x0a;Restart Playnite now to finish the update?</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsUpdateFailed">The update could not be installed automatically. Your current version was kept.&#x0a;&#x0a;Reason: {0}&#x0a;&#x0a;Open the release page to update manually?</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsUpdateUpToDate">You are using the latest version ({0}).</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsUpdateCheckFailed">Could not check for updates: {0}</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsUpdateGameRunning">A game is running. Close it and try again, so Playnite can restart safely.</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsUpdateDevMode">This copy runs from a developer folder, so automatic updates are disabled. Latest release: {0}.</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsUpdateNoNotes">(no description published)</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsUpdated">Local Achievements was updated to version {0}.</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsUpdateMode">Update notifications</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsUpdateModeDialog">Ask me with a window</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsUpdateModeNotification">Only show a Playnite notification</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsUpdateModeOff">Do not check for updates</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsCheckUpdates">Check for updates now</sys:String>
+
+    <sys:String x:Key="LOCLocalAchievementsSettingsAutoReapply">Restore achievements automatically when SuccessStory refreshes its data</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsReappliedNotificationSingle">{0}: {1} achievements restored in SuccessStory data. Click to restart Playnite and apply.</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsReappliedNotificationMultiple">{0} achievements restored in SuccessStory data for: {1}. Click to restart Playnite and apply.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsReappliedPromptSingle">{0} achievements were found and restored for {1}!&#x0a;&#x0a;SuccessStory requires restarting Playnite to display the achievements in the interface.&#x0a;&#x0a;Do you want to restart Playnite now to apply the changes?</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsReappliedPromptMultiple">Achievements were found and restored for the following games:&#x0a;{0}&#x0a;&#x0a;Total restored achievements: {1}.&#x0a;SuccessStory requires restarting Playnite to display the achievements in the interface.&#x0a;&#x0a;Do you want to restart Playnite now to apply the changes?</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsAchievementCount">{0} achievements</sys:String>
+
+    <sys:String x:Key="LOCLocalAchievementsSettingsRunnerHeader">Custom Local Runner (RAGE9)</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsRunnerEnable">Enable optional local achievement tracking for a configurable RAGE9 runner</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsRunnerHint">Optional (off by default): tracks exact CStatsMgr stat thresholds and runtime unlock events for 55-achievement Xbox Series / PS5 lists in SuccessStory, with idempotent local persistence and an achievement viewer.</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsRunnerExeLabel">Runner or game executable (.exe):</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsRunnerExtraExes">Monitor additional runner executables (up to 2 extra .exe)</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsRunnerExe2Label">Additional runner executable #2 (.exe):</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsRunnerExe3Label">Additional runner executable #3 (.exe):</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsRunnerSavesLabel">Custom saves / state folder (optional):</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsRunnerSavesHint">Optional: point directly to the saves folder if it is outside the executable directory (the plugin also checks data\*\saves and saves next to each .exe).</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsRunnerBrowse">Browse...</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsRunnerPlatform">Platform detection:</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsSettingsRunnerPlatformAuto">Auto (PS5 / Xbox Series)</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsRunnerMenuSection">Custom Local Runner</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsRunnerViewMenu">View Local Achievements</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsRunnerSyncMenu">Sync / Check Now</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsRunnerSyncNow">Sync / Check now</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsRunnerViewerTitle">Local Achievements — {0}</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsRunnerCounter">{0} / {1} unlocked</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsRunnerFilterAll">All</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsRunnerFilterUnlocked">Unlocked</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsRunnerFilterLocked">Locked</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsRunnerRevealHidden">Reveal hidden</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsRunnerHideSpoilers">Hide spoilers</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsRunnerSectionUnlocked">Unlocked ({0})</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsRunnerSectionLocked">Locked ({0})</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsRunnerEmptyFilter">No achievements match this filter.</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsRunnerHiddenTitle">Hidden achievement</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsRunnerHiddenDesc">Click "Reveal hidden" to show details.</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsRunnerStatProgress">Verified stat progress: {0}</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsRunnerSyncResult">Platform: {0}&#x0a;Unlocked: {1} / {2}&#x0a;New unlocks verified: {3}&#x0a;Restored from local state: {4}</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsRunnerNoGameFound">No matching game found. Select the game in Playnite or configure the runner executable first.</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsRunnerDisabled">Enable the Custom Local Runner option above first.</sys:String>
+    <sys:String x:Key="LOCLocalAchievementsProgressUpdatedNotification">Local Achievements: {0} partial achievement progress bars updated across {1} games. Click to restart Playnite and display them in SuccessStory.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsProgressRestartPrompt">{0} partial achievement progress bars were synchronized!&#x0a;&#x0a;SuccessStory requires restarting Playnite to display updated progress bars. Restart now?</sys:String>
+
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSTitle">Non-Steam integration</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSAccount">Steam account (userdata)</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSQuickRemove">Remove linked shortcut…</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSQuickRestore">Restore removed shortcut…</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSNext">Load preview</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSAccountError">Select a valid account. If the active account changed, reopen this window.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSNoSteam">Steam installation not found.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSClose">Steam did not close or reopened. Finish games and downloads, exit Steam and try again.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSInvalid">Cannot read this file safely. Check the shortcut file and image formats.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSChanged">Data changed or validation failed. Reopen the preview and check the link.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSRollback">Recovery incomplete. Inspect the .la-*.bak backups before retrying.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSActionError">Choose a matching File action with an existing .exe, resolved arguments and a valid working folder. For scripts or emulator profiles, add a direct File action first.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSNoAction">No compatible launch action was found. Check the game's installation in its launcher or choose an existing executable and its launch arguments below.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSChooseExecutable">Choose executable…</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSManualExecutable">Enter path manually…</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSManualExecutableTitle">Executable or shortcut path</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSManualExecutableHint">Paste the full path to an .exe or .lnk shortcut (with or without quotes). For Xbox / Game Pass games in C:\XboxGames or WindowsApps, Windows may block opening the main .exe in the file dialog even as Administrator — prefer gamelaunchhelper.exe inside the Content folder or paste the path here.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSProtectedExeWarning">Note: this executable is inside a protected Xbox/Microsoft Store folder. If Steam cannot launch it due to Windows permissions, select gamelaunchhelper.exe in the same Content folder.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSShortcutNoExe">This .lnk shortcut does not point directly to an .exe file. Select gamelaunchhelper.exe in the game folder or use "Enter path manually…".</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSArguments">Launch arguments (optional)</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSTrackingError">Choose a game-specific tracking folder and a delay of 0–120000 ms.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSTimeError">No valid local playtime record. Check localconfig.vdf.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSProgressError">No readable SuccessStory list for this game.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSTask">Operation</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSSave">Add, update or repair shortcut</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSBind">Link an existing shortcut</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSRecover">Copy selected shortcut from userdata/0</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSRestore">Restore original action</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSUnlink">Unlink and restore action, keep Steam shortcut</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSRemove">Back up and remove the Steam shortcut and linked data</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSEntry">Steam shortcut</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSNone">No shortcut selected</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSAction">Source action · executable</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSLaunch">Play via Steam (use the Steam shortcut as the play action, with reversible original actions)</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSPlay">Play via Steam</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSWatch">Track processes in this folder (use the final game folder for launchers)</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSDelay">Tracking delay (ms)</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSRepair">Replace this old Steam URL action when enabling Steam launch</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSArt">Select artwork to replace in Steam. Unchecked slots keep existing files.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSCover">Cover</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSWide">Horizontal</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSHero">Hero</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSLogo">Logo</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSIcon">Icon</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSBrowse">Choose…</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSTotals">Playnite {0} min · Steam {1} min · {2} achievements</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSHours">Playtime (replace total)</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSKeep">Keep unchanged</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSImport">Steam → Playnite</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSExport">Playnite → Steam</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSRecord">Record Playnite sessions locally and refresh enabled snapshots on exit</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSSnapshot">Save a local copy of SuccessStory achievements and game details</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSReview">Review and apply</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSDiagnostic">Diagnostics</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSTest">Test saved launch</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSTestConfirm">Start this game now via Playnite and Steam?</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSMissing">Link a shortcut first.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSDuplicate">Shortcut conflict. Link the existing entry or review the selected action.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSBindFirst">Link the existing shortcut first. To switch IDs, unlink the current shortcut.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSProtocol">Check the Steam URL protocol registration and the saved play action.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSConfirm">{0} · {2}&#x0a;Steam {1} · ID {3}&#x0a;Playtime {5}&#x0a;{6}&#x0a;Files to change&#x0a;{4}&#x0a;Steam files will be written while Steam is closed. Other shortcuts are preserved. Use Restore action or adjacent .la-*.bak files to undo file replacements. Apply?</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSAutoClose">If Steam is running, the plugin will request a normal exit and reopen it after saving. Finish games and downloads before confirming.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSApplying">Waiting for Steam and applying changes…</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSUndoRemove">Restore shortcut and link from the latest removal backup</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSNoBackup">No removal backup exists for this game and account.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSRemovalInfo">Linked data includes unchanged artwork, sessions, the local progress copy and unchanged exported playtime. Your Playnite game and original progress will be preserved.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSPriorTime">Restore previous Steam playtime</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSBackupTime">Restore exported Steam playtime</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSSessionFiles">Session records</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSAutoStart">Steam will start automatically after the shortcut is created.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSStarted">Changes saved. Steam is starting.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSStartFailed">Changes saved, but Steam could not start. Open Steam manually.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSDone">Changes saved and verified.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSSelectArt">Preselect missing artwork in the preview</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSAutomatic">Automatically import higher Steam totals for this shortcut</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSClearArt">Remove unchanged artwork exported by this plugin</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSMissingArt">No unchanged exported artwork found.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSRefreshInfo">Update information and achievements…</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSRefreshInfoConfirm">Update the linked shortcut’s local data from Playnite? Its ID, artwork, playtime and play actions are preserved.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSRefreshInfoDone">Information updated. The Steam addon will read it on the next refresh.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSManageAddon">Install or update Local Achievements Addon…</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSAddonHostConfirm">The addon requires Millennium. Open its official installer page and accept its terms? Return to this option after installation.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSAddonInstallConfirm">Local Achievements Addon shows local achievements and details using Millennium. Icons may be fetched from image providers over the internet. Once confirmed, Steam will close normally if running and the addon will be installed or updated and enabled. Finish games and downloads first. Allow installation?</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSAddonInstalled">Addon installed and enabled in Millennium configuration. Open the Steam library and select a linked shortcut.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSAddonMissing">The addon package is missing from this build or Millennium is not installed.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSAddonVersion">This addon requires Millennium 3.7 or later in the 3.x series.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSAddonFailed">Addon installation or update failed.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSAddonRestartFailed">Steam could not reopen. Open it manually.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSReviewUpdate">Review and update</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSAddonHint">Optional: the Millennium addon is only needed to show achievements, activity, and details inside Steam. Shortcuts, artwork, and playtime still work without it.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSAddonUpdateAvailable">An update is available for Local Achievements Addon (Millennium v{0}). Click here or open the plugin settings to update.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSAddonButtonOptional">Install Local Achievements Addon (Millennium) — Optional…</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSAddonButtonUpdate">Update Local Achievements Addon (Millennium) to v{0}…</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSAddonButtonInstalled">Reinstall Local Achievements Addon (Millennium v{0})…</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSSearchOnline">Search online…</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSArtSearchTitle">Search {0} online</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSArtSearchButton">Search</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSArtSearchMatch">Game:</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSArtSearchApiKey">SteamGridDB key (optional):</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSArtSearchSaveKey">Save</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSArtSearchGetKey">Get key</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSArtSearchLoading">Searching artwork…</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSArtSearchCount">{0} images found for {1}. Click an image to apply it.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSArtSearchEmpty">No artwork found for this slot. Try another game title.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSArtSearchNoKeyEmpty">No Steam Store artwork found. For non-Steam titles or more covers, logos, heroes, and icons, add a free SteamGridDB API key above.</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSArtSearchDownloading">Downloading full-resolution image…</sys:String>
+    <sys:String xml:space="preserve" x:Key="LOCLocalAchievementsNSArtSearchDownloadFailed">Could not download or decode the selected image.</sys:String>
+</ResourceDictionary>

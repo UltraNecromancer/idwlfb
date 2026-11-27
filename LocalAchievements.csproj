@@ -1,0 +1,50 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net462</TargetFramework>
+    <AssemblyName>LocalAchievements</AssemblyName>
+    <RootNamespace>LocalAchievements</RootNamespace>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+    <UseWPF>true</UseWPF>
+    <InstallToPlaynite Condition="'$(InstallToPlaynite)' == ''">false</InstallToPlaynite>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Tests\**\*.cs" />
+    <EmbeddedResource Include="bin\MillenniumBuild\out\dev.uwaazy.localachievements.star"
+                      LogicalName="LocalAchievements.MillenniumAddon"
+                      Condition="Exists('bin\MillenniumBuild\out\dev.uwaazy.localachievements.star')" />
+    <Page Remove="PlayniteRelease\**\*.xaml" />
+    <PackageReference Include="PlayniteSDK" Version="6.11.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+  </ItemGroup>
+
+  <Target Name="PostBuild" AfterTargets="PostBuildEvent" Condition="'$(InstallToPlaynite)' == 'true'">
+    <Exec Command="robocopy &quot;$(TargetDir.TrimEnd('\'))&quot; &quot;$(AppData)\Playnite\Extensions\LocalAchievements&quot; /E /IS /R:2 /W:1 &amp; if %errorlevel% leq 8 exit 0" />
+  </Target>
+
+<ItemGroup>
+    <None Update="extension.yaml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="icon.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <Page Remove="Localization\**\*.xaml" />
+    <None Include="Localization\**\*.xaml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Update="PlayniteSDK">
+      <ExcludeAssets>runtime</ExcludeAssets>
+    </PackageReference>
+  </ItemGroup>
+  
+</Project>
